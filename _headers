@@ -1,0 +1,6 @@
+/img/*
+  Cache-Control: public, max-age=604800
+/*.vcf
+  Content-Type: text/vcard; charset=utf-8
+/*.dxf
+  Content-Type: application/dxf
